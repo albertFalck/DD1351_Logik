@@ -1,0 +1,12 @@
+“Bindning” = Det värde (liten bokstav) som en variabel (stor bokstav) får av en fråga. T.ex:
+
+    ‘? - T = f (a ,Y , Z ) , T = f (X ,X , b ) .  
+
+Här så vet vi att T = f(a, Y, Z), men T är också lika med f(X, X, b). Det finns då 4st variabler: T, X, Y och Z. 
+Om f(a, Y, Z) = f(X, X, b) så måste då a = X, Y = X och Z = b. Som sammanfattning:
+X = a
+Y = X = a
+Z = b
+T = f(a, a, b) 
+
+Exempel: https://lpn.swi-prolog.org/lpnpage.php?pagetype=html&pageid=lpn-htmlse5 
